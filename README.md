@@ -1,4 +1,4 @@
-# Hulin Backrooms RPG｜愛娜系列模組
+# Hulin Backrooms RPG｜愛娜模組系列
 
 為《Hulin Backrooms RPG》製作的三個獨立模組。以愛娜的角色互動、戰鬥玩法及魅力屬性為核心，擴充探索與多人冒險的選擇。
 
