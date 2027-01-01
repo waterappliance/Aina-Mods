@@ -11,7 +11,7 @@
 | 模組 | 目前版本 | 下載 |
 | --- | --- | --- |
 | 女僕好感度（Aina Affection） | 0.1.0 | [Aina_Affection_v0.1.0.zip](../../releases/download/v0.1.0/Aina_Affection_v0.1.0.zip) |
-| 更好的女僕（Better Aina） | 0.1.0 | [Better_Aina_v0.1.0.zip](../../releases/download/v0.1.0/Better_Aina_v0.1.0.zip) |
+| 更好的女僕（Better Aina） | 0.1.1 | [Better_Aina_v0.1.1.zip](../../releases/download/better-aina-v0.1.1/Better_Aina_v0.1.1.zip) |
 | 更好的魅力（Better Charisma） | 0.1.0 | [Better_Charisma_v0.1.0.zip](../../releases/download/v0.1.0/Better_Charisma_v0.1.0.zip) |
 
 [所有版本與更新紀錄](../../releases)
